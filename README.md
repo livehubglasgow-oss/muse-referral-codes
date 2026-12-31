@@ -21,3 +21,5 @@ Please:
 ## Community codes
 
 - 78WC8R
+- 5OYQRI — Melbin (22 uses left, reported Dec 30; join at muse.ai/join and redeem in Settings within 48 hours; both sides receive the reward per invite terms)
+
