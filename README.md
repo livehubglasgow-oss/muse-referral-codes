@@ -21,3 +21,5 @@ Please:
 ## Community codes
 
 - 78WC8R
+- BG00W4 — Join at https://muse.ai/join, then enter it in Settings within 48 hours. Referral disclosure: both the new user and the code holder receive 1B tokens.
+
