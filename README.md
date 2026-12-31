@@ -21,3 +21,4 @@ Please:
 ## Community codes
 
 - 78WC8R
+- 4AWSR6 (16 uses left as of Dec 31, 2026)
