@@ -21,3 +21,5 @@ Please:
 ## Community codes
 
 - 78WC8R
+
+- UJCON2 — join at https://muse.ai/join, then redeem within 48 hours in Settings (my own code; see PR description for details and disclosure)
