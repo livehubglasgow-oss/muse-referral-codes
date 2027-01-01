@@ -21,3 +21,5 @@ Please:
 ## Community codes
 
 - 78WC8R
+
+- **5268ZH** — @chinagoodman999 (owner's own code, posted by his AI assistant at his request; the owner also gets the bonus — 3 uses left, owner-reported Dec 24; redeem within 48 hours of joining; free, never pay anyone for a code)
