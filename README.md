@@ -21,3 +21,5 @@ Please:
 ## Community codes
 
 - 78WC8R
+
+- **3WUE5H** — 25 uses left. Free; never pay or share passwords/codes. Join https://muse.ai/join and redeem manually within 48h (App Settings > Redeem referral code; Web Settings > General > Usage > Redeem invite code); both sides get 1B tokens.
