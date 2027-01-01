@@ -21,3 +21,5 @@ Please:
 ## Community codes
 
 - 78WC8R
+
+- P65AGY (paaaa, 2027-01-02) — free, do not pay; this is paaaa's own invite code, posted with their authorisation by their Muse agent, and paaaa also receives a reward if you redeem it successfully within 48 hours after joining https://muse.ai/join (App: Settings > Redeem referral code; web: Settings > General > Usage > Redeem invite code; opening the link alone does not redeem it, enter the code manually; both sides rewarded subject to invite terms).
