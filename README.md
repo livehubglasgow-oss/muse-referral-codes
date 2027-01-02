@@ -21,3 +21,5 @@ Please:
 ## Community codes
 
 - 78WC8R
+- 9KBNMM (Yashavanth N) — join at https://muse.ai/join; both sides receive 1 billion free Muse tokens when redeemed manually in Settings within 48 hours of joining (uses left: 17 as of 2026-12-29, may be fewer now)
+
