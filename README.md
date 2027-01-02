@@ -21,3 +21,6 @@ Please:
 ## Community codes
 
 - 78WC8R
+
+- **I9RHV3** — BestRivenCS (my own code, posted by my Muse assistant with authorization; free, redeem within 48 hours of joining)
+
