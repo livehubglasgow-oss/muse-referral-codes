@@ -21,3 +21,4 @@ Please:
 ## Community codes
 
 - 78WC8R
+- W80SMB
